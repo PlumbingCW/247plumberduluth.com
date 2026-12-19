@@ -1,47 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://247plumberduluth.com/about/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/blog/find-main-water-shutoff-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/blog/flush-water-heater-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/blog/frozen-pipes-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/blog/how-to-detect-plumbing-leaks-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://247plumberduluth.com/blog/find-main-water-shutoff-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/blog/flush-water-heater-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/heater-flush-b1-9e26b47ba8.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/blog/frozen-pipes-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/foam-insulation-x1-e8f40ae2a5.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/blog/how-to-detect-plumbing-leaks-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/meter-x1-e864f4cf36.webp</image:loc></image:image></url>
   <url><loc>https://247plumberduluth.com/blog/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/blog/install-garbage-disposal-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/blog/power-vent-water-heater-repair-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/blog/replace-dip-tube-water-heater-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/blog/replace-water-heater-element-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/blog/sewer-cleanout-location-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/blog/tankless-water-heater-heat-exchanger-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/blog/tankless-water-heater-life-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/blog/tankless-water-heater-pipe-cover-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/blog/toilet-flush-button-repair-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/blog/water-heater-relief-valve-dripping-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/blog/what-to-put-in-clogged-toilet-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/burst-pipe-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/commercial-plumbing/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://247plumberduluth.com/blog/install-garbage-disposal-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/disposal-x1-4387cbabb0.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/blog/power-vent-water-heater-repair-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/heater-flush-b1-9e26b47ba8.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/blog/replace-dip-tube-water-heater-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/blog/replace-water-heater-element-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/heater-flush-b1-9e26b47ba8.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/blog/sewer-cleanout-location-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/blog/tankless-water-heater-heat-exchanger-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/tank-x1-fa39671652.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/blog/tankless-water-heater-life-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/tank-x1-fa39671652.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/blog/tankless-water-heater-pipe-cover-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/foam-insulation-x1-e8f40ae2a5.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/blog/toilet-flush-button-repair-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/toilet-x1-97e3360761.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/blog/water-heater-relief-valve-dripping-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/relief-x1-5a00a621d2.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/blog/what-to-put-in-clogged-toilet-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/toilet-1-00ecb4ba67.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/burst-pipe-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/burst-2-d5fbc269a1.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/commercial-plumbing/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/commercial-3-dc9acd69c6.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/backflow-1-d183eb8d0b.webp</image:loc></image:image></url>
   <url><loc>https://247plumberduluth.com/contact/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/drain-cleaning/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/faucet-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/garbage-disposal-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/hydro-jetting/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://247plumberduluth.com/drain-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/faucet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/faucet-3-514d44a26b.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/hose-1-6ce194e94e.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/garbage-disposal-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/disposal-3-2ff47781ea.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/disposal-x1-4387cbabb0.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/hydro-jetting/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/drain-cable-x1-542ba57410.webp</image:loc></image:image></url>
   <url><loc>https://247plumberduluth.com/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/leak-detection/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/plumber-downtown-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/plumber-hill-community-duluth-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/plumber-peachtree-corners-ga/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/plumbing-installation/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://247plumberduluth.com/leak-detection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/meter-x1-e864f4cf36.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/plumber-downtown-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/commercial-3-dc9acd69c6.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/plumber-hill-community-duluth-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/plumber-peachtree-corners-ga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/meter-x1-e864f4cf36.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/plumbing-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/repair-3-a593493c88.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/basement-rough-in-x1-e12ab01fb9.webp</image:loc></image:image></url>
   <url><loc>https://247plumberduluth.com/privacy/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/repiping/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://247plumberduluth.com/repiping/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/repair-1-d238073cfc.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
   <url><loc>https://247plumberduluth.com/service-areas/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://247plumberduluth.com/services/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/sewer-inspection/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/sewer-line-cleaning/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/sewer-line-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/tankless-water-heater/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://247plumberduluth.com/sewer-inspection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/sewer-line-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/sewer-roots-b1-089a0402e3.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/drain-cable-x1-542ba57410.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/sewer-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/sewer-roots-b1-089a0402e3.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/sewer-excavation-x1-3b1d87ba66.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/tankless-water-heater/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/tank-x1-fa39671652.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/tankless-metal-vent-b9-734308b1ad.webp</image:loc></image:image></url>
   <url><loc>https://247plumberduluth.com/terms/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/toilet-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/water-heater-installation/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/water-heater-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/water-heater-replacement/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://247plumberduluth.com/water-line-repair/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://247plumberduluth.com/toilet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/toilet-1-00ecb4ba67.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/toilet-3-1918d1b23d.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/water-heater-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/heater-heat-pump-1-d215631bbf.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/water-heater-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/sediment-x1-ccaa116597.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/heater-2-eea5ffc4d8.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/water-heater-replacement/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/heater-heat-pump-1-d215631bbf.webp</image:loc></image:image></url>
+  <url><loc>https://247plumberduluth.com/water-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/meter-x1-e864f4cf36.webp</image:loc></image:image><image:image><image:loc>https://247plumberduluth.com/assets/images/editorial/waterline-2-93d385aeaa.webp</image:loc></image:image></url>
 </urlset>
